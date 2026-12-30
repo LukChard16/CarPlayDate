@@ -1,0 +1,7 @@
+Package: com.123bnb.carplaydate
+Name: CarPlayDate
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Description: CarPlay status bar customization - hand-made date/weather/battery icons with X/Y offsets (auto-switch for bar orientation), plus hide-switches for native status bar controls. Rewritten from 100% verified Airaw 1.6.7 reverse-engineering against iOS 16.4.1.
+Maintainer: rebuilt-from-airaw-reverse-engineering
+Depends: mobilesubstrate, firmware (>= 15.0)
