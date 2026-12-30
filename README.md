@@ -21,15 +21,15 @@ CarPlay 状态栏自定义插件，基于对 Airaw 1.6.7 的完整逆向重写�
 
 ## 源码结构
 
-源码包 `CarPlayDate_1.0.12_source.zip` 原样展开在 `CarPlayDate/` 下：
+源码平铺在仓库根目录：
 
 | 路径 | 说明 |
 |---|---|
-| `CarPlayDate/Tweak.xm` | tweak 主体实现 |
-| `CarPlayDate/Makefile`、`control` | Theos 构建配置与 Debian 包元信息 |
-| `CarPlayDate/prefs/` | 设置页源码与资源 |
-| `CarPlayDate/layout/` | 打包布局与配置 |
-| `CarPlayDate/_stage/` | 打包阶段产物（含编译后的 prefs bundle 与 tweak dylib） |
+| `Tweak.xm` | tweak 主体实现 |
+| `Makefile`、`control` | Theos 构建配置与 Debian 包元信息 |
+| `prefs/` | 设置页源码与资源 |
+| `layout/` | 打包布局与配置 |
+| `_stage/` | 打包阶段产物（含编译后的 prefs bundle 与 tweak dylib） |
 
 ## 构建
 
