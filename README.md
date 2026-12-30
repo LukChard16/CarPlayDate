@@ -33,7 +33,7 @@ CarPlay 状态栏自定义插件，基于对 Airaw 1.6.7 的完整逆向重写�
 
 ## 构建
 
-在配置好 Theos 与 roothide 工具链的环境下进入 `CarPlayDate/` 执行：
+在配置好 Theos 与 roothide 工具链的环境下，直接在仓库根目录执行：
 
 ```bash
 make FINALPACKAGE=1
